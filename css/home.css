@@ -1,59 +1,41 @@
 main {
-    padding: 40px 40px 100px;
+    padding: 40px 40px 80px;
 }
 
 .hero {
-    max-width: 900px;
-    margin: 80px auto 120px;
-    padding: 50px 0;
     text-align: center;
+    padding: 0 20px;
 }
 
-.hero-subtitle {
-    color: #9a9a9a;
-    text-transform: uppercase;
-    letter-spacing: 4px;
-    font-size: .75rem;
-    margin-bottom: 18px;
-}
-
-.hero-title {
-    color: #d4af37;
-    font-size: 3.4rem;
+.hero h2 {
+    font-size: 1.8rem;
     font-weight: 400;
-    letter-spacing: 3px;
-    margin-bottom: 25px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #d4af37;
+    margin-bottom: 20px;
+    
+}
+
+.hero-line {
+    width: 80px;
+    height: 2px;
+    background: #d4af37;
+    margin: 0 auto 30px;
+    opacity: 0.8;
 }
 
 .hero-description {
-    max-width: 720px;
+    color: #bdbdbd;
+    max-width: 750px;
     margin: auto;
-    color: #c8c8c8;
-    line-height: 1.9;
     font-size: 1.05rem;
-}
-
-.hero-button {
-    display: inline-block;
-    margin-top: 45px;
-    text-decoration: none;
-    color: #d4af37;
-    border: 1px solid rgba(212, 175, 55, 0.3);
-    padding: 14px 32px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    font-size: 0.75rem;
-    transition: 0.3s ease;
-}
-
-.hero-button:hover {
-    background: rgba(212, 175, 55, 0.08);
-    border-color: rgba(212, 175, 55, 0.6);
+    line-height: 1.8;
 }
 
 .featured-cities {
     max-width: 1300px;
-    margin: auto;
+    margin: 70px auto;
     scroll-margin-top: 180px;
 }
 
@@ -160,14 +142,6 @@ main {
         padding: 20px 20px 70px;
     }
 
-    .hero {
-        margin: 50px auto;
-    }
-
-    .hero-title {
-        font-size: 2.3rem;
-    }
-
     .image-wrapper {
         height: 260px;
     }
@@ -180,16 +154,13 @@ main {
 
 @media(max-width:480px) {
 
-    .hero-title {
-        font-size: 1.9rem;
+    .hero h2{
+        font-size:1.5rem;
+        letter-spacing:2px;
     }
 
-    .hero-description {
-        font-size: .95rem;
-    }
-
-    .section-title {
-        font-size: 1.6rem;
+    .hero-description{
+        font-size:.95rem;
     }
 
     .image-wrapper {
