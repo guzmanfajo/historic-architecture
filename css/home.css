@@ -34,7 +34,7 @@ main {
 }
 
 .featured-cities {
-    max-width: 1300px;
+    max-width: 1200px;
     margin: 70px auto;
     scroll-margin-top: 180px;
 }
@@ -58,7 +58,7 @@ main {
 .cities-grid {
     display: grid;
     grid-template-columns: repeat(2,1fr);
-    gap: 45px;
+    gap: 35px;
 }
 
 .city-link {
@@ -68,12 +68,15 @@ main {
 }
 
 .city-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
     overflow: hidden;
     background: linear-gradient(to bottom,#111,#060606);
     border: 1px solid rgba(212,175,55,.08);
     transition: .35s;
     box-shadow: 0 20px 45px rgba(0,0,0,.35);
-    padding: 20px;
+    padding: 15px;
 }
 
 .city-card:hover {
@@ -84,7 +87,7 @@ main {
 
 .image-wrapper {
     overflow: hidden;
-    height: 330px;
+    aspect-ratio: 16 / 9;
 }
 
 .image-wrapper img {
@@ -100,7 +103,8 @@ main {
 }
 
 .city-content {
-    padding: 35px;
+    flex: 1;
+    padding: 25px;
 }
 
 .city-content h3 {
@@ -142,10 +146,6 @@ main {
         padding: 20px 20px 70px;
     }
 
-    .image-wrapper {
-        height: 260px;
-    }
-
     .city-content {
         padding: 28px;
     }
@@ -161,10 +161,6 @@ main {
 
     .hero-description{
         font-size:.95rem;
-    }
-
-    .image-wrapper {
-        height: 220px;
     }
 
     .city-content h3 {
